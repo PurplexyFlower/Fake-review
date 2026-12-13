@@ -1,4 +1,4 @@
-# Cross-Generator AI Review Detection
+# Cross-Generator AI Review Detection kk
 
 This repository studies a practical question: **does a detector trained on one
 text generator recognize reviews produced by another?**
